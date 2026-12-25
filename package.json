@@ -1,5 +1,5 @@
 {
-  "name": "eco-backup-disaster-recovery",
+  "name": "@eco/backup-disaster-recovery",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
